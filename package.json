@@ -8,12 +8,12 @@
   "license": "MIT",
   "homepage": "",
   "author": {
-    "name": "xsdlr",
-    "email": "xsdlr123@gmail.com"
+    "name": "mingjiezxc",
+    "email": "89357282@qq.com"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/xsdlr/n8n-nodes-dingtalk-stream.git"
+    "url": "https://github.com/mingjiezxc/n8n-nodes-dingtalk-streams.git"
   },
   "engines": {
     "node": ">=20.15"
@@ -37,7 +37,8 @@
     ],
     "nodes": [
       "dist/nodes/DingTalk/DingTalkStreamTriggerNode.node.js",
-      "dist/nodes/DingTalk/DingTalkReplayNode.node.js"
+      "dist/nodes/DingTalk/DingTalkReplayNode.node.js",
+      "dist/nodes/DingTalk/DingTalkStreamTriggerTopicCardNode.node.js"
     ]
   },
   "devDependencies": {
